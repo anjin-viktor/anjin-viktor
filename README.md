@@ -6,10 +6,10 @@ C++ developer focused on high-performance systems for video capture, processing,
 
 ## Highlights
 
-- **Medialooks** - Senior C++ Developer / Technical Lead (2019–2026)  
-  Development and maintenance of Medialooks VideoSDK, software architecture, performance optimization, and technical leadership of a team of 4–7 engineers.
+- **Medialooks** - Senior C++ Developer | Technical Lead (2019-2026)  
+  Development and maintenance of Medialooks VideoSDK, software architecture, performance optimization, and technical leadership of a team of 4-7 C++ developers.
 
-- **Elecard** - C++ Developer (2012–2019)  
+- **Elecard** - C++ Developer (2012-2019)  
   Development and maintenance of DirectShow/GStreamer Codec SDKs, multiplexers, demultiplexers, video encoders, and network streaming components.
 
 ## Tech Stack
