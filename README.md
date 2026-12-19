@@ -1,71 +1,34 @@
 # Viktor Anzhin (Виктор Анжин)
 
-### Senior C++ Developer | Multimedia & Digital Video
+**Senior C++ Developer | Multimedia & Digital Video**
 
-C++ developer specializing in digital video and multimedia. Focused on developing high-performance systems for capture, processing, playback, transcoding and streaming.
+C++ developer focused on high-performance systems for video capture, processing, playback, transcoding, and streaming. Experience includes multimedia SDK development, low-level work with media container formats and codecs, real-time streaming, hardware acceleration, and technical leadership.
 
-My experience includes multimedia SDK development, low-level work with media container formats and video codecs, real-time streaming, and hardware acceleration. I also have experience in technical leadership, software architecture, engineering workflows and open-source development.
+## Highlights
 
-## Professional Experience
+- **Medialooks** - Senior C++ Developer / Technical Lead (2019–2026)  
+  Development and maintenance of Medialooks VideoSDK, software architecture, performance optimization, and technical leadership of a team of 4–7 engineers.
 
-### Medialooks
+- **Elecard** - C++ Developer (2012–2019)  
+  Development and maintenance of DirectShow/GStreamer Codec SDKs, multiplexers, demultiplexers, video encoders, and network streaming components.
 
-**Senior C++ Developer / Technical Lead** | 2019–2026
+## Tech Stack
 
-Development and maintenance of Medialooks VideoSDK and other C++-based multimedia products.
+**C++** · FFmpeg · GStreamer · DirectShow · HEVC/H.265 · AVC/H.264 · MPEG-2 · MPEG-TS · MP4 · MKV · MXF · UDP · RTP · RTSP · HLS · MPEG-DASH · WebRTC · NVIDIA · Intel Quick Sync · AMD AMF · Blackmagic Design DeckLink · AJA · Qt
 
-**Key responsibilities and areas of work:**
+## Open Source
 
-- Development of high-performance components using C++.
-- Integration of third-party multimedia libraries, SDKs and professional video hardware.
-- Performance optimization, stability improvements and debugging of complex issues in VideoSDK components.
-- Technical leadership of a team of 4-7 engineers.
-- Technical planning, task breakdown, and assignment of technical responsibilities.
-- Managed technical debt and improved engineering infrastructure.
-- Technical interviews and C++ developers onboarding.
+I maintain multimedia projects under the [@virinext](https://github.com/virinext) GitHub account:
 
-**Technologies:** C++, FFmpeg, DirectShow, WebRTC, COM, NVIDIA, Intel Quick Sync, AMD AMF, Blackmagic Design DeckLink, AJA.
+- [HEVCESBrowser](https://github.com/virinext/HEVCESBrowser) - C++/Qt application for analyzing HEVC elementary streams.
+- [Pipeviz](https://github.com/virinext/Pipeviz) - C++/Qt application for building and testing GStreamer pipelines.
 
-### Elecard
-
-**C++ Developer** | 2012–2019
-
-Development and maintenance of Elecard DirectShow Codec SDK and Elecard GStreamer Codec SDK.
-
-**Key responsibilities:**
-
-- Implementation of new features and maintenance of multimedia SDK components.
-- Supporting existing and developing new multiplexers and demultiplexers (MPEG-TS, MP4, MKV, MXF).
-- Maintained and enhanced AVC/H.264 and MPEG-2 video encoders.
-- Supporting and developing network streaming components (UDP, RTP, RTSP, HLS, MPEG-DASH).
-
-**Technologies:** C++, DirectShow, GStreamer, MPEG-TS, H.264, MPEG-2 Video.
-
-## Technical Expertise
-
-- **Languages:** C++
-- **Multimedia frameworks:** FFmpeg, GStreamer, DirectShow
-- **Video codecs:** HEVC / H.265, AVC / H.264, MPEG-2 Video
-- **Media containers:** MPEG-TS, MP4, MKV, MXF
-- **Streaming protocols:** UDP, RTP, RTSP, HLS, MPEG-DASH, WebRTC
-- **Hardware acceleration:** NVIDIA, Intel Quick Sync, AMD AMF
-- **Desktop development:** Qt
-
-## Open-Source Projects
-
-I maintain several open-source projects focused on digital video and multimedia technologies under the [@virinext](https://github.com/virinext) GitHub account.
-
-- **[HEVCESBrowser](https://github.com/virinext/hevcesbrowser)** — C++/Qt application for analyzing HEVC (H.265) elementary streams.
-- **[Pipeviz](https://github.com/virinext/pipeviz)** — C++/Qt application for visual construction, configuration and testing of GStreamer pipelines.
-
-See [github.com/virinext](https://github.com/virinext) for more multimedia projects.
+See [github.com/virinext](https://github.com/virinext) for more projects.
 
 ## Research & Teaching
 
-Alongside software development, I am involved in university teaching and research, focusing on digital watermarking.
+Teaching web application security at university (Tomsk State University); research focused on digital watermarking.
 
 ## Links
 
-- **Research projects:** [github.com/anjin-viktor](https://github.com/anjin-viktor)
-- **Multimedia projects:** [github.com/virinext](https://github.com/virinext)
-- **Google Scholar:** [Profile](https://scholar.google.com/citations?user=gWer6KIAAAAJ)
+[Multimedia projects](https://github.com/virinext) · [Google Scholar](https://scholar.google.com/citations?user=gWer6KIAAAAJ)
